@@ -1,7 +1,7 @@
 # Welcome to the Acquisition wiki!
 ## Introduction
 **Acquisition** capture depth, color and Point Cloud data with Intel Realsense F200. You can set Segmentation's and HOG-SVM's parameters to run according to your requirement.
-## Issue   
-You can submit some question which faced with in Debugging. And we will fix them as soon as possible.
+## Issue   which
+You can submit questions which faced with in Debugging. And we will fix them as soon as possible.
 ## Other
 To be continue ...
